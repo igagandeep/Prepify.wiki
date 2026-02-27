@@ -2,7 +2,7 @@
 
 Not ready to install? Try the live hosted demo.
 
-**[https://prepify.vercel.app](https://prepify.vercel.app)**
+**[https://prepify-rho.vercel.app](https://prepify-rho.vercel.app)**
 
 ---
 
