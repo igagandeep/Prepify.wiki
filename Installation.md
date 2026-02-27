@@ -12,7 +12,7 @@ The easiest way to get started. No terminal needed.
 
 ### Steps
 
-1. Visit the [Prepify home page](https://prepify.vercel.app)
+1. Visit the [Prepify home page](https://prepify-rho.vercel.app/)
 2. Click **"Download for Windows"** — this downloads `setup.bat`
 3. Double-click `setup.bat` to run it
 4. The script automatically clones the repo, installs all dependencies, and sets everything up
